@@ -1,0 +1,11 @@
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/bin/Debug/net10.0/ECommerceSystem.Core.deps.json
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/bin/Debug/net10.0/ECommerceSystem.Core.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/bin/Debug/net10.0/ECommerceSystem.Core.pdb
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ECommerceSystem.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ECommerceSystem.Core.AssemblyInfoInputs.cache
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ECommerceSystem.Core.AssemblyInfo.cs
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ECommerceSystem.Core.csproj.CoreCompileInputs.cache
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ECommerceSystem.Core.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/refint/ECommerceSystem.Core.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ECommerceSystem.Core.pdb
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ref/ECommerceSystem.Core.dll

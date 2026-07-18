@@ -1,0 +1,26 @@
+using ECommerceSystem.Application; // Add this using directive
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Add services to the container.
+builder.Services.AddControllers();
+
+// 1. Register the native .NET OpenAPI services
+builder.Services.AddOpenApi();
+
+// Register your Application Layer Services (MediatR, etc.)
+builder.Services.AddApplicationServices(); 
+
+var app = builder.Build();
+
+// 2. Map the OpenAPI JSON endpoint in the HTTP request pipeline
+if (app.Environment.IsDevelopment())
+{
+    app.MapOpenApi();
+}
+
+app.UseHttpsRedirection();
+app.UseAuthorization();
+app.MapControllers();
+
+app.Run();

@@ -1,0 +1,34 @@
+using ECommerceSystem.Application.Features.Products.Commands.CreateProduct;
+using MediatR;
+using Microsoft.AspNetCore.Mvc;
+
+namespace ECommerceSystem.API.Controllers;
+
+[ApiController]
+[Route("api/[controller]")]
+public class ProductsController : ControllerBase
+{
+    private readonly ISender _mediator;
+
+    // We inject ISender (MediatR) to route our commands
+    public ProductsController(ISender mediator)
+    {
+        _mediator = mediator;
+    }
+
+    [HttpPost]
+    public async Task<IActionResult> CreateProduct([FromBody] CreateProductCommand command)
+    {
+        try
+        {
+            var productId = await _mediator.Send(command);
+            
+            // Returns a HTTP 201 Created status with the newly generated ID
+            return CreatedAtAction(null, null, new { id = productId });
+        }
+        catch (ArgumentException ex)
+        {
+            return BadRequest(new { message = ex.Message });
+        }
+    }
+}

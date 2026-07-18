@@ -1,0 +1,17 @@
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/bin/Debug/net10.0/ECommerceSystem.Infrastructure.deps.json
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/bin/Debug/net10.0/ECommerceSystem.Infrastructure.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/bin/Debug/net10.0/ECommerceSystem.Infrastructure.pdb
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/bin/Debug/net10.0/ECommerceSystem.Application.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/bin/Debug/net10.0/ECommerceSystem.Core.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/bin/Debug/net10.0/ECommerceSystem.Application.pdb
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/bin/Debug/net10.0/ECommerceSystem.Core.pdb
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/ECommerceSystem.Infrastructure.csproj.AssemblyReference.cache
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/ECommerceSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/ECommerceSystem.Infrastructure.AssemblyInfoInputs.cache
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/ECommerceSystem.Infrastructure.AssemblyInfo.cs
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/ECommerceSystem.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/ECommerc.EAFAF1D8.Up2Date
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/ECommerceSystem.Infrastructure.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/refint/ECommerceSystem.Infrastructure.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/ECommerceSystem.Infrastructure.pdb
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/obj/Debug/net10.0/ref/ECommerceSystem.Infrastructure.dll

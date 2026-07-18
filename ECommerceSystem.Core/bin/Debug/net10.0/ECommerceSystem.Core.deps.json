@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ECommerceSystem.Core/1.0.0": {
+        "runtime": {
+          "ECommerceSystem.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ECommerceSystem.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

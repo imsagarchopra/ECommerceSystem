@@ -1,0 +1,15 @@
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/bin/Debug/net10.0/ECommerceSystem.Application.deps.json
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/bin/Debug/net10.0/ECommerceSystem.Application.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/bin/Debug/net10.0/ECommerceSystem.Application.pdb
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/bin/Debug/net10.0/ECommerceSystem.Core.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/bin/Debug/net10.0/ECommerceSystem.Core.pdb
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerceSystem.Application.csproj.AssemblyReference.cache
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerceSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerceSystem.Application.AssemblyInfoInputs.cache
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerceSystem.Application.AssemblyInfo.cs
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerceSystem.Application.csproj.CoreCompileInputs.cache
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerc.6F8FC409.Up2Date
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerceSystem.Application.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/refint/ECommerceSystem.Application.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerceSystem.Application.pdb
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ref/ECommerceSystem.Application.dll
