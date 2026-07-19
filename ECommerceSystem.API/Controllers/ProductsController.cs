@@ -1,4 +1,5 @@
 using ECommerceSystem.Application.Features.Products.Commands.CreateProduct;
+using ECommerceSystem.Application.Features.Products.Queries.GetProductById;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 
@@ -14,6 +15,20 @@ public class ProductsController : ControllerBase
     public ProductsController(ISender mediator)
     {
         _mediator = mediator;
+    }
+
+   [HttpGet("{id:guid}")]
+    public async Task<IActionResult> GetProductById(Guid id)
+    {
+        var query = new GetProductByIdQuery(id);
+        var product = await _mediator.Send(query);
+
+        if (product == null)
+        {
+            return NotFound();
+        }
+
+        return Ok(product);
     }
 
     [HttpPost]

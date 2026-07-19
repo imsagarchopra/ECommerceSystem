@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "6bvbYr6S1qY=",
+  "dgSpecHash": "AcMLGyDOYBA=",
   "success": true,
   "projectFilePath": "/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/ECommerceSystem.Infrastructure.csproj",
   "expectedPackageFiles": [
@@ -12,6 +12,7 @@
     "/Users/sagarchopra/.nuget/packages/microsoft.entityframeworkcore.relational/10.0.4/microsoft.entityframeworkcore.relational.10.0.4.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/microsoft.extensions.caching.abstractions/10.0.10/microsoft.extensions.caching.abstractions.10.0.10.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/microsoft.extensions.caching.memory/10.0.10/microsoft.extensions.caching.memory.10.0.10.nupkg.sha512",
+    "/Users/sagarchopra/.nuget/packages/microsoft.extensions.caching.stackexchangeredis/10.0.10/microsoft.extensions.caching.stackexchangeredis.10.0.10.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/microsoft.extensions.configuration.abstractions/10.0.4/microsoft.extensions.configuration.abstractions.10.0.4.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.10/microsoft.extensions.dependencyinjection.10.0.10.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.10/microsoft.extensions.dependencyinjection.abstractions.10.0.10.nupkg.sha512",
@@ -24,7 +25,9 @@
     "/Users/sagarchopra/.nuget/packages/microsoft.identitymodel.logging/8.14.0/microsoft.identitymodel.logging.8.14.0.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/microsoft.identitymodel.tokens/8.14.0/microsoft.identitymodel.tokens.8.14.0.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/npgsql/10.0.3/npgsql.10.0.3.nupkg.sha512",
-    "/Users/sagarchopra/.nuget/packages/npgsql.entityframeworkcore.postgresql/10.0.3/npgsql.entityframeworkcore.postgresql.10.0.3.nupkg.sha512"
+    "/Users/sagarchopra/.nuget/packages/npgsql.entityframeworkcore.postgresql/10.0.3/npgsql.entityframeworkcore.postgresql.10.0.3.nupkg.sha512",
+    "/Users/sagarchopra/.nuget/packages/pipelines.sockets.unofficial/2.2.8/pipelines.sockets.unofficial.2.2.8.nupkg.sha512",
+    "/Users/sagarchopra/.nuget/packages/stackexchange.redis/2.7.27/stackexchange.redis.2.7.27.nupkg.sha512"
   ],
   "logs": []
 }
