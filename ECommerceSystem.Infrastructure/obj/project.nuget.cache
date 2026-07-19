@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "AcMLGyDOYBA=",
+  "dgSpecHash": "h2O1WVgHQsY=",
   "success": true,
   "projectFilePath": "/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Infrastructure/ECommerceSystem.Infrastructure.csproj",
   "expectedPackageFiles": [
+    "/Users/sagarchopra/.nuget/packages/fluentvalidation/12.1.1/fluentvalidation.12.1.1.nupkg.sha512",
+    "/Users/sagarchopra/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.1.1/fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/mediatr/14.2.0/mediatr.14.2.0.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
     "/Users/sagarchopra/.nuget/packages/microsoft.entityframeworkcore/10.0.10/microsoft.entityframeworkcore.10.0.10.nupkg.sha512",
