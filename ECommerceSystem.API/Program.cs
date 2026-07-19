@@ -14,8 +14,19 @@ builder.Services.AddOpenApi();
 builder.Services.AddApplicationServices(); 
 builder.Services.AddInfrastructureServices(builder.Configuration); // Add this line to register infrastructure services
 
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAngularApp", policy =>
+    {
+        policy.WithOrigins("http://localhost:4200") // 👈 Your Angular development URL
+              .AllowAnyHeader()
+              .AllowAnyMethod();
+    });
+});
+
 var app = builder.Build();
 
+app.UseCors("AllowAngularApp"); // 👈 MUST sit right before routing/controllers!
 // Enable our custom global error catching layer
 app.UseMiddleware<ExceptionHandlingMiddleware>();
 
