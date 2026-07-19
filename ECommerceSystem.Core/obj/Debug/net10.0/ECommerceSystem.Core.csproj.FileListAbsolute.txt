@@ -9,3 +9,4 @@
 /Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/refint/ECommerceSystem.Core.dll
 /Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ECommerceSystem.Core.pdb
 /Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ref/ECommerceSystem.Core.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Core/obj/Debug/net10.0/ECommerceSystem.Core.sourcelink.json

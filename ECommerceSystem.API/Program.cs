@@ -1,4 +1,5 @@
-using ECommerceSystem.Application; // Add this using directive
+using ECommerceSystem.Application; // Add this using directive 
+using ECommerceSystem.Infrastructure; // Add this using directive for infrastructure extension methods
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,6 +11,7 @@ builder.Services.AddOpenApi();
 
 // Register your Application Layer Services (MediatR, etc.)
 builder.Services.AddApplicationServices(); 
+builder.Services.AddInfrastructureServices(builder.Configuration); // Add this line to register infrastructure services
 
 var app = builder.Build();
 

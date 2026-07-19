@@ -13,3 +13,4 @@
 /Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/refint/ECommerceSystem.Application.dll
 /Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerceSystem.Application.pdb
 /Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ref/ECommerceSystem.Application.dll
+/Users/sagarchopra/Projects/ECommerceSystem/ECommerceSystem.Application/obj/Debug/net10.0/ECommerceSystem.Application.sourcelink.json
