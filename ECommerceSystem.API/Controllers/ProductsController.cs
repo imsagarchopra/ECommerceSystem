@@ -31,6 +31,15 @@ public class ProductsController : ControllerBase
         return Ok(product);
     }
 
+    [HttpGet]
+    public async Task<IActionResult> GetAllProducts()
+    {
+        var query = new GetAllProductsQuery();
+        var products = await _mediator.Send(query);
+
+        return Ok(products);
+    }
+
     [HttpPost]
     public async Task<IActionResult> CreateProduct([FromBody] CreateProductCommand command)
     {
